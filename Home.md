@@ -87,7 +87,6 @@ This guide provides a quick overview of the requirements and best practices for 
 - **Don't** leave the project folder without a PDF file.
 - **Don't** place more than one PDF file in the root of the project folder.
 - **Don't** use a PDF that is password-protected or encrypted.
-- **Don't** move, rename, or delete an audio/video file after assigning it to a slide.
 
 ### Slide Settings
 
