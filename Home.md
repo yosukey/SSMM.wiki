@@ -45,10 +45,13 @@ This guide provides a quick overview of the requirements and best practices for 
     - **Color (select one)**: Grayscale, Sepia, or Negative.
     - **Processing (select any)**: Horizontal Flip, Vertical Flip, Blur, or Pixelate.
 
-### Transitions & Intervals
+### Intervals & Transitions
 
-- **Interval to Next**: The duration (in seconds) between slides, where a static image of the current slide is shown.
+The interval is created by holding a static image of the **last frame** of the current slide for the first half of the duration, and then showing a static image of the **first frame** of the next slide for the second half.
+
+- **Interval to Next**: The duration (in seconds) between slides.
 - **Transition to Next**: An animated effect (e.g., Fade, Wipe) that plays during the "Interval to Next" period.
+- **Transition Gallery**: You can preview all available animation effects by opening the **Transition Gallery** from the "Tools" menu.
 - **Requirement**: To use a transition, the **"Interval to Next" must be greater than 0 seconds**.
 - The **final slide** does not have interval or transition settings.
 
