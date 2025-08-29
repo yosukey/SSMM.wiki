@@ -41,7 +41,16 @@ This guide provides a quick overview of the requirements and best practices for 
 - **Position**: Place the video overlay in one of five fixed positions: Center, Upper Left, Upper Right, Bottom Left, or Bottom Right.
 - **Scale**: Set the size of the overlay as a **percentage of the main video's height**.
 - **Effects**: Apply various visual effects to the PinP video:
-    - **Shape (select one)**: Circle, Chroma key (green screen), or Vignette.
+    - **Shape (select one)**: 
+        - **Circle**:
+            - This effect crops your rectangular PinP video into a perfect circle, which is great for a profile picture or "webcam" style of presentation.
+            - How it works: The circle is always centered within your PinP video frame. Its diameter is equal to the shorter side of your video. For example, on a standard widescreen (1920x1080) video, the diameter of the circle will be 1080 pixels. This ensures the circle never looks stretched or distorted.
+        - **Chroma key** (green screen)
+            - This effect makes the background of your video transparent, allowing you to appear directly over your slide content without a rectangular box around you.
+            - Limitations: You cannot change the target color (it is always green). The sensitivity and edge-blending settings are pre-configured to work in most common lighting conditions and cannot be adjusted through the user interface.
+        - **Vignette**
+            - This effect adds a subtle, artistic darkening to the corners and edges of your PinP video.
+            - Limitations: The intensity and size of the vignette effect are a standard preset and cannot be adjusted.
     - **Color (select one)**: Grayscale, Sepia, or Negative.
     - **Processing (select any)**: Horizontal Flip, Vertical Flip, Blur, or Pixelate.
 
