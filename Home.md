@@ -52,6 +52,7 @@ This guide provides a quick overview of the requirements and best practices for 
             - This effect adds a subtle, artistic darkening to the corners and edges of your PinP video.
             - Limitations: The intensity and size of the vignette effect are a standard preset and cannot be adjusted.
     - **Color (select one)**: Grayscale, Sepia, or Negative.
+        - The Color effects are mutually exclusive with the Chroma key effect. You cannot select a Color effect and the Chroma key effect at the same time.
     - **Processing (select any)**: Horizontal Flip, Vertical Flip, Blur, or Pixelate.
 
 ### Intervals & Transitions
